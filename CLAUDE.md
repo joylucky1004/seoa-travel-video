@@ -14,3 +14,4 @@
 - Output format is always vertical 9:16, 1080x1920, H.264/AAC.
 - Run tests with `python -m pytest -q` before committing.
 - UI text and README are in Korean; code and comments in English.
+- Instagram handle for CTA / subtitles is `@staypicker.kr` (formerly `@staypick.kr`).

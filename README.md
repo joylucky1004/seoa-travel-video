@@ -2,7 +2,7 @@
 
 SEOA 캐릭터가 등장하는 여행 인스타그램 릴스(9:16)를 자동으로 만드는 프로젝트입니다.
 **Claude Code**로 개발하고, **공식 Higgsfield API**로 AI 영상을 만든 뒤, **Python + FFmpeg**로
-편집 · 한국어 자막 · 마지막 CTA(`Follow @staypick.kr`)까지 자동으로 처리합니다.
+편집 · 한국어 자막 · 마지막 CTA(`Follow @staypicker.kr`)까지 자동으로 처리합니다.
 
 > ⚠️ 기본값은 **Mock 모드**입니다. Higgsfield API를 호출하지 않으므로 크레딧이 사용되지 않습니다.
 > Mock 모드에서는 FFmpeg가 색상 화면으로 된 임시 클립을 만들어 전체 흐름을 무료로 테스트합니다.
@@ -26,7 +26,7 @@ SEOA 캐릭터가 등장하는 여행 인스타그램 릴스(9:16)를 자동으�
 | 장면 클립 · 최종 릴스 MP4 다운로드 | ✅ |
 | FFmpeg 자동 편집 (정규화 · 이어붙이기 · 인코딩) | ✅ |
 | 한국어 자막 자동 삽입 (ASS / libass) | ✅ |
-| 엔딩 CTA “Follow @staypick.kr” | ✅ |
+| 엔딩 CTA “Follow @staypicker.kr” | ✅ |
 | 환경변수(.env)로 API 키 관리 | ✅ |
 | 배경음악, 업로드 자동화 | ⏳ 예정 |
 
@@ -165,7 +165,7 @@ iPad 입력 (제목 · 장소 · 장면별 내용/자막)
 FFmpeg 편집 ── 1080×1920 / 30fps 정규화 → CTA 카드 추가 → 이어붙이기
    │
    ▼
-자막 삽입 ── 장면별 한국어 자막 + 마지막 “Follow @staypick.kr”
+자막 삽입 ── 장면별 한국어 자막 + 마지막 “Follow @staypicker.kr”
    │
    ▼
 reel_final.mp4 (H.264 + AAC, faststart)

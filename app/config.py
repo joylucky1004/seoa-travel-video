@@ -58,7 +58,7 @@ class Settings(BaseSettings):
     video_width: int = 1080
     video_height: int = 1920
     video_fps: int = 30
-    cta_text: str = "Follow @staypick.kr"
+    cta_text: str = "Follow @staypicker.kr"
     cta_duration_seconds: float = 2.5
     subtitle_font_name: str = "Noto Sans KR"
 

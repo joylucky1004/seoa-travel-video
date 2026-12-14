@@ -2,7 +2,7 @@
 
 Pipeline:
   1. normalize every clip to 1080x1920 / 30fps / H.264 (scale-to-cover + center crop)
-  2. append an ending CTA card ("Follow @staypick.kr")
+  2. append an ending CTA card ("Follow @staypicker.kr")
   3. concatenate
   4. burn Korean subtitles + CTA text (ASS via libass) and add a silent stereo track
 """

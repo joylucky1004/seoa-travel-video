@@ -44,9 +44,9 @@ def test_secret_not_leaked_in_repr(monkeypatch):
 
 
 def test_ass_has_korean_and_cta():
-    ass = build_ass([Cue(0, 2, "안녕 제주"), Cue(2, 4, "Follow @staypick.kr", style="CTA")],
+    ass = build_ass([Cue(0, 2, "안녕 제주"), Cue(2, 4, "Follow @staypicker.kr", style="CTA")],
                     width=1080, height=1920, font_name="Noto Sans KR", sub_style={})
-    assert "안녕 제주" in ass and "Follow @staypick.kr" in ass and "PlayResY: 1920" in ass
+    assert "안녕 제주" in ass and "Follow @staypicker.kr" in ass and "PlayResY: 1920" in ass
 
 
 def test_wrap_korean():
